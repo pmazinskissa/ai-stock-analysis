@@ -1,0 +1,30 @@
+# AI Stock Analysis - Python Dependencies
+# ==========================================
+
+# Data Collection
+yfinance>=0.2.36
+pandas>=2.0.0
+requests>=2.31.0
+fredapi>=0.5.1
+
+# LLM Integration
+anthropic>=0.18.0
+
+# Analysis & Statistics
+numpy>=1.24.0
+scipy>=1.11.0
+statsmodels>=0.14.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Database (sqlite3 is built-in)
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+
+# Development (optional)
+jupyter>=1.0.0
+ipykernel>=6.25.0

@@ -1,0 +1,14 @@
+﻿# Large files
+data/database.db
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
